@@ -1,0 +1,64 @@
+import random
+rock = """
+      _______
+  ---'  ____)
+        (_____)
+        (_____)
+        (_____)
+     .__(___)
+       """
+paper = """
+      _______
+  ---'   ____)____
+            ______)
+            _______)
+           _______)
+     ._______)
+       """    
+scissors = """  
+      ______________
+______"         ______)
+           __________)
+          (____)
+--------.__(___)
+       """
+
+
+
+
+
+
+print ( "Welcome to the rock , papr and scissors game" )
+q_1 = input (" press enter to start or type (help)for the rules ")
+if q_1 == "help":
+    print ("""****************RULES********************* 
+    1 YOU choose and the computer  chooses randomly
+    2 rock  beats scissors
+    3 scissors beats paper   
+    4 paper beats rock""")
+else :
+    print ("OK")
+GUES = input ("choose rock , paper or scissors") . capitalize()
+if GUES == "Rock":
+    print ( "the your choice is :" ,rock)
+elif GUES == "Paper":
+    print ( "the your choice is :",paper)
+elif GUES == "Scissors":
+       print ( "the your choice is:",scissors)
+else:
+    print ("invalid choice")
+rand = random.choice(["Rock" , "Paper" , "Scissors"])
+if rand == "Rock":
+         print ( "the computer choice is :",rock)
+elif rand == "Paper":
+         print ( "the computer choice is :",paper)
+else:
+        print ( "the computer choice is :",scissors)
+
+if  GUES == rand:
+   print ("its a tie")
+elif GUES == "Rock" and rand == "Scissors" or GUES== "Paper" and rand == "Rock" or GUES=="Scissors" and rand == "Paper":
+    print ("you win")
+    print (f"you chose {GUES} and the computer chose {rand}")
+else:
+     print ("you lose")  
